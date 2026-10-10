@@ -686,6 +686,126 @@
     .dl-icon-wrap { width: 44px; height: 44px; font-size: 22px; }
     .dl-title { font-size: 14px; }
   }
+
+  /* ── COMPACT MOBILE OVERRIDES ── */
+  /* hero smaller at all sizes */
+  .hero { padding: 28px 24px 10px; }
+  .hero h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.08; letter-spacing: -.045em; }
+  .hero p { font-size: 14px; margin-top: 10px; line-height: 1.55; max-width: 520px; }
+  .hero-eyebrow { margin-bottom: 10px; padding: 4px 11px; font-size: 9.5px; }
+  .hero-actions { margin-top: 14px; }
+  .hero-primary-btn, .hero-secondary-btn { padding: 9px 16px; font-size: 11px; }
+  .hero-stats { margin-top: 14px; max-width: 360px; gap: 8px; }
+  .stat-card { padding: 8px 6px; border-radius: 12px; }
+  .stat-value { font-size: 18px; }
+  .stat-label { font-size: 8.5px; margin-top: 2px; }
+  /* compact desktop / all sizes */
+  .topbar { height: 52px; padding: 0 28px; }
+  .logo-box { width: 32px; height: 32px; border-radius: 9px; }
+  .logo-name { font-size: 16px; }
+  .topbar-badge { padding: 4px 10px; font-size: 10.5px; }
+  .install-topbar-btn { padding: 6px 13px; font-size: 10.5px; }
+  .hero { padding: 22px 28px 6px; }
+  .hero h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); max-width: 640px; }
+  .hero p { font-size: 13px; max-width: 480px; margin-top: 8px; }
+  .hero-actions { margin-top: 12px; gap: 8px; }
+  .hero-stats { max-width: 300px; margin-top: 12px; }
+  .stat-value { font-size: 16px; }
+  .download-wrap { padding: 0 28px 14px; }
+  .download-banner { padding: 12px 18px; gap: 14px; border-radius: 16px; }
+  .dl-icon-wrap { width: 38px; height: 38px; font-size: 19px; border-radius: 11px; }
+  .dl-title { font-size: 13px; margin-bottom: 1px; }
+  .dl-subtitle { font-size: 11px; }
+  .dl-pills { margin-top: 5px; }
+  .dl-btn-primary { padding: 8px 16px; font-size: 11px; }
+  .dl-btn-secondary { padding: 8px 12px; font-size: 10.5px; }
+  .grid { grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 14px 28px 28px; max-width: 1280px; }
+  .card { border-radius: 16px; }
+  .card-accent { height: 3px; }
+  .card-header { padding: 12px 14px 8px; gap: 10px; }
+  .app-icon { width: 36px; height: 36px; border-radius: 11px; font-size: 17px; }
+  .app-icon svg { width: 18px; height: 18px; }
+  .card-title { font-size: 12.5px; }
+  .card-desc { font-size: 10.5px; margin-top: 1px; }
+  .open-btn { padding: 5px 12px; font-size: 10px; }
+  .card-footer { padding: 2px 14px 11px; }
+  .tag { font-size: 9px; padding: 2px 8px; }
+  .footer { padding-bottom: 12px; }
+  @media (max-width: 1100px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 860px) { .grid { grid-template-columns: repeat(2, 1fr); padding: 12px 16px 20px; } .topbar, .hero, .download-wrap { padding-left: 16px; padding-right: 16px; } }
+  @media (max-width: 768px) {
+    .topbar { height: 48px; padding: 0 12px; gap: 8px; }
+    .logo-box { width: 30px; height: 30px; border-radius: 8px; }
+    .logo-name { font-size: 15px; }
+    .topbar-badge { display: none; }
+    .install-topbar-btn { margin-left: auto; padding: 5px 11px; font-size: 10px; }
+
+    .hero { padding: 14px 14px 4px; }
+    .hero-eyebrow { display: none; }
+    .hero h1 { font-size: 1.55rem; line-height: 1.1; letter-spacing: -.04em; }
+    .hero p { display: none; }
+    .hero-actions { margin-top: 12px; gap: 8px; }
+    .hero-primary-btn, .hero-secondary-btn { padding: 8px 14px; font-size: 11px; flex: 1; }
+    .hero-stats { margin-top: 12px; gap: 8px; grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .stat-card { padding: 8px 6px; border-radius: 12px; }
+    .stat-value { font-size: 17px; }
+    .stat-label { font-size: 8.5px; margin-top: 2px; letter-spacing: .08em; }
+
+    .download-wrap { padding: 0 12px 10px; }
+    .download-banner { padding: 12px 14px; gap: 10px; border-radius: 16px; }
+    .dl-icon-wrap { display: none; }
+    .dl-title { font-size: 13px; }
+    .dl-subtitle, .dl-pills { display: none; }
+    .dl-actions { flex-direction: row; gap: 8px; }
+    .dl-btn-primary, .dl-btn-secondary { padding: 8px 10px; font-size: 11px; }
+
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 10px 12px 18px; }
+    .hero h1 { font-size: 1.55rem; }
+    .card { border-radius: 14px; animation-duration: .3s; }
+    .card:hover { transform: none; }
+    .card-accent { height: 3px; }
+    .card-header { padding: 10px 12px; gap: 10px; }
+    .app-icon { width: 34px; height: 34px; border-radius: 10px; font-size: 16px; }
+    .app-icon svg { width: 18px; height: 18px; }
+    .card-title { font-size: 12.5px; }
+    .card-desc { font-size: 10.5px; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .open-btn { padding: 6px 12px; font-size: 10px; }
+    .card-footer { display: none; }
+
+    .footer { padding-bottom: 12px; font-size: 10px; }
+    .overlay-bar { height: 44px; padding: 0 10px; }
+  }
+  @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
+
+  /* ── COMPACT HERO FOR ALL SMALL / MEDIUM SCREENS ── */
+  @media (max-width: 1000px) {
+    .topbar { height: 48px; padding: 0 14px; gap: 8px; }
+    .logo-box { width: 30px; height: 30px; border-radius: 8px; }
+    .logo-name { font-size: 15px; }
+    .topbar-badge { display: none; }
+    .install-topbar-btn { margin-left: auto; padding: 5px 11px; font-size: 10px; }
+
+    .hero { padding: 14px 14px 4px; }
+    .hero-shell { padding: 0; }
+    .hero-eyebrow { display: none; }
+    .hero h1 { font-size: 1.6rem; line-height: 1.1; letter-spacing: -.04em; max-width: 100%; }
+    .hero p { display: none; }
+    .hero-actions { margin-top: 12px; gap: 8px; flex-wrap: nowrap; }
+    .hero-primary-btn, .hero-secondary-btn { padding: 8px 14px; font-size: 11px; flex: 1; max-width: 200px; }
+    .hero-stats { margin: 12px auto 0; gap: 8px; max-width: 360px; grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .stat-card { padding: 8px 6px; border-radius: 12px; }
+    .stat-value { font-size: 17px; }
+    .stat-label { font-size: 8.5px; margin-top: 2px; letter-spacing: .08em; }
+
+    .download-wrap { padding: 0 14px 10px; }
+    .download-banner { padding: 12px 14px; gap: 10px; border-radius: 16px; flex-direction: row; align-items: center; }
+    .dl-icon-wrap { display: none; }
+    .dl-title { font-size: 13px; margin: 0; }
+    .dl-subtitle, .dl-pills { display: none; }
+    .dl-actions { width: auto; flex-direction: row; gap: 8px; }
+    .dl-btn-primary, .dl-btn-secondary { width: auto; padding: 8px 10px; font-size: 11px; }
+    .grid { padding-top: 10px; gap: 10px; }
+  }
 </style>
 </head>
 <body>
