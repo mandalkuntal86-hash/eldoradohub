@@ -806,6 +806,16 @@
     .dl-btn-primary, .dl-btn-secondary { width: auto; padding: 8px 10px; font-size: 11px; }
     .grid { padding-top: 10px; gap: 10px; }
   }
+
+  /* ── INSTALL BUTTONS: keep original size ── */
+  .install-topbar-btn { padding: 7px 16px; font-size: 11px; }
+  .hero-primary-btn, .hero-secondary-btn { padding: 13px 22px; font-size: 12px; flex: none; }
+  .dl-btn-primary { padding: 10px 20px; font-size: 12px; }
+  .dl-btn-secondary { padding: 10px 16px; font-size: 11px; }
+  @media (max-width: 680px) {
+    .dl-actions { width: 100%; flex-direction: column; gap: 8px; }
+    .dl-btn-primary, .dl-btn-secondary { width: 100%; justify-content: center; }
+  }
 </style>
 </head>
 <body>
@@ -1080,7 +1090,16 @@
 
   // Register service worker
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloading) return;
+      reloading = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+      .then(reg => reg.update())
+      .catch(() => {});
   }
 </script>
 </body>
