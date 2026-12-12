@@ -1,5 +1,5 @@
 // Bump this number whenever you want to force every device to refresh
-const CACHE = 'eldorado-v3';
+const CACHE = 'eldorado-v4';
 
 self.addEventListener('install', () => self.skipWaiting());
 
